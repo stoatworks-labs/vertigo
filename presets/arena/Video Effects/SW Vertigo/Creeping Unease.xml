@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Preset name="Creeping Unease" uniqueId="VG01" className="SW Vertigo">
+  <versionInfo name="Resolume Arena" majorVersion="7" minorVersion="29" microVersion="0" revision="33052"/>
+  <RenderPass name="SW Vertigo" type="DryWetEffect" uniqueTypeId="VG01" uniqueId="2801574987053" baseType="DryWetEffect">
+    <Params name="Params">
+    </Params>
+    <RenderPass name="SW Vertigo" type="FFGLEffect" uniqueTypeId="VG01" uniqueId="4395461598826" baseType="Effect" dwType="Effect">
+      <Params name="Params">
+        <ParamRange name="Dolly" T="DOUBLE" default="0.30000001192092896" value="0.42">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Relief" T="DOUBLE" default="0.75" value="0.62">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Anchor" T="DOUBLE" default="1" value="1">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Falloff" T="DOUBLE" default="0.5" value="0.5">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Smooth" T="DOUBLE" default="0.25" value="0.25">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamChoice name="Edges" T="FLOAT" default="2" value="2" storeChoices="0"/>
+        <ParamChoice name="Preset" T="FLOAT" default="0" value="4" storeChoices="0"/>
+      </Params>
+      <FFGLPlugin name="FFGLPlugin" uniqueId="VG01"/>
+    </RenderPass>
+  </RenderPass>
+</Preset>

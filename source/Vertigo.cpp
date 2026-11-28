@@ -1,5 +1,6 @@
 #include "Vertigo.h"
 
+#include "ArenaPresets.h"
 #include "Diag.h"
 #include "Dolly.h"
 #include "Presets.h"
@@ -162,6 +163,12 @@ Vertigo::Vertigo()
 	FFGLLog::LogToHost( "Created Vertigo effect" );
 
 	vertigo::diag::init();
+
+	// Resolume's own preset menu. Here and not in InitGL: the SDK builds a
+	// prototype instance when the plugin loads, before Arena lists its presets,
+	// so they are there on the first launch. Writes nothing outside Arena or
+	// Avenue.
+	stoatworks::arena_presets::installBundled( &vertigo::diag::info );
 }
 
 FFResult Vertigo::InitGL( const FFGLViewportStruct* vp )

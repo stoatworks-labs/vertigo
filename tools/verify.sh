@@ -263,6 +263,32 @@ else
 fi
 
 # ---------------------------------------------------------------------------
+# Resolume's own preset menu.
+#
+# presets/arena.json is generated from source/Presets.h, and the XML CMake
+# compiles in is built from it by stoatworks-backend/resolume-presets. Both
+# must be current. The kit lives outside this repo, so a machine without the
+# backend checkout skips that half.
+# ---------------------------------------------------------------------------
+step "Arena presets"
+if python3 tools/arena_presets_table.py --check; then
+	:
+else
+	failures=$((failures + 1))
+fi
+KIT="${ARENA_PRESETS_KIT:-$HOME/Projects/infrastructure/stoatworks-backend/resolume-presets/arena_presets.py}"
+if [ -f "$KIT" ]; then
+	if python3 "$KIT" build . --check; then
+		echo "   presets/arena/**.xml agrees with presets/arena.json"
+	else
+		printf '\033[31mFAILED: presets/arena/**.xml is stale: run %s build .\033[0m\n' "$KIT"
+		failures=$((failures + 1))
+	fi
+else
+	printf '   \033[33mskip\033[0m  the XML: no preset kit at %s (set ARENA_PRESETS_KIT)\n' "$KIT"
+fi
+
+# ---------------------------------------------------------------------------
 # Registration.
 #
 # The failure this catches is specific and silent: CFFGLPluginInfo registers

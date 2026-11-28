@@ -1,0 +1,144 @@
+{
+  "SW Vertigo": {
+    "kind": "effect",
+    "uid": "VG01",
+    "keep": [
+      "Depth",
+      "Centre X",
+      "Centre Y",
+      "Overscan",
+      "Quality",
+      "Opacity"
+    ],
+    "presets": [
+      {
+        "name": "Vertigo",
+        "params": {
+          "Dolly": 0.3,
+          "Relief": 0.75,
+          "Anchor": 1.0,
+          "Falloff": 0.5,
+          "Smooth": 0.25,
+          "Edges": "Clamp",
+          "Preset": "Vertigo"
+        }
+      },
+      {
+        "name": "Vertigo (Push In)",
+        "params": {
+          "Dolly": 0.7,
+          "Relief": 0.75,
+          "Anchor": 1.0,
+          "Falloff": 0.5,
+          "Smooth": 0.25,
+          "Edges": "Clamp",
+          "Preset": "Vertigo (Push In)"
+        }
+      },
+      {
+        "name": "Stairwell",
+        "params": {
+          "Dolly": 0.66,
+          "Relief": 0.25,
+          "Anchor": 1.0,
+          "Falloff": 0.55,
+          "Smooth": 0.25,
+          "Edges": "Clamp",
+          "Preset": "Stairwell"
+        }
+      },
+      {
+        "name": "Creeping Unease",
+        "params": {
+          "Dolly": 0.42,
+          "Relief": 0.62,
+          "Anchor": 1.0,
+          "Falloff": 0.5,
+          "Smooth": 0.25,
+          "Edges": "Clamp",
+          "Preset": "Creeping Unease"
+        }
+      },
+      {
+        "name": "Slam",
+        "params": {
+          "Dolly": 0.05,
+          "Relief": 0.9,
+          "Anchor": 1.0,
+          "Falloff": 0.4,
+          "Smooth": 0.25,
+          "Edges": "Clamp",
+          "Preset": "Slam"
+        }
+      },
+      {
+        "name": "Mid Anchor",
+        "params": {
+          "Dolly": 0.3,
+          "Relief": 0.75,
+          "Anchor": 0.5,
+          "Falloff": 0.5,
+          "Smooth": 0.25,
+          "Edges": "Clamp",
+          "Preset": "Mid Anchor"
+        }
+      },
+      {
+        "name": "Deep Field",
+        "params": {
+          "Dolly": 0.35,
+          "Relief": 0.75,
+          "Anchor": 1.0,
+          "Falloff": 0.82,
+          "Smooth": 0.35,
+          "Edges": "Clamp",
+          "Preset": "Deep Field"
+        }
+      },
+      {
+        "name": "Mirror Pull",
+        "params": {
+          "Dolly": 0.18,
+          "Relief": 0.8,
+          "Anchor": 1.0,
+          "Falloff": 0.5,
+          "Smooth": 0.3,
+          "Edges": "Mirror"
+        }
+      },
+      {
+        "name": "Far Anchor",
+        "params": {
+          "Dolly": 0.3,
+          "Relief": 0.75,
+          "Anchor": 0.0,
+          "Falloff": 0.5,
+          "Smooth": 0.25,
+          "Edges": "Clamp"
+        }
+      },
+      {
+        "name": "Gentle Drift",
+        "params": {
+          "Dolly": 0.44,
+          "Relief": 0.55,
+          "Anchor": 0.8,
+          "Falloff": 0.45,
+          "Smooth": 0.4,
+          "Edges": "Clamp"
+        }
+      },
+      {
+        "name": "Punch In Black",
+        "params": {
+          "Dolly": 0.88,
+          "Relief": 0.85,
+          "Anchor": 1.0,
+          "Falloff": 0.5,
+          "Smooth": 0.15,
+          "Edges": "Black"
+        }
+      }
+    ]
+  }
+}
