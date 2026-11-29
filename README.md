@@ -154,6 +154,20 @@ one sets the shot controls; editing any of them afterwards falls back to Custom.
 They leave **Depth** alone on purpose: whether a clip carries a usable depth map
 is a fact about the footage, not a look.
 
+**Resolume's own preset menu** (the dropdown at the top of the effect's panel)
+has eleven from v0.1.8: the seven above, which also set the Preset control so
+the two agree, plus four the control doesn't have. **Mirror Pull** is a hard pull
+back with mirrored edges, so the widened frame shows no smear; **Far Anchor**
+locks the far plane instead of the subject, so the foreground swells towards
+you; **Gentle Drift** is a slow, shallow move, for under a long shot; **Punch In
+Black** is a hard push in with black edges. There's nothing to install: the
+first time Arena or Avenue loads Vertigo, it writes them into `Documents/Resolume
+Arena/Presets/Video Effects/SW Vertigo/` before Resolume reads that folder. They
+leave Depth, Centre X, Centre Y, Overscan, Quality and Arena's Opacity alone.
+Vertigo only replaces a preset it wrote and you haven't changed: edit one and
+yours stays, delete one and it stays gone. Delete the folder to get them all
+back, or set `STOATWORKS_ARENA_PRESETS=off` to stop it writing anything.
+
 ## Two things worth knowing
 
 **The pull-back direction has no edge artefacts.** Pulling back magnifies the
@@ -206,6 +220,7 @@ on my development Mac.
 | `vgtest --anchor` — the anchor surface does not move | 55 combinations, **0.0000 of travel** on the anchor while the frame travels up to 0.25 |
 | `vgtest --depth` — the GPU's fixed-point depth solve against the same solve in double | 45 combinations, worst **0.8 of a level** |
 | `tools/sweep.py` — no control silently dead | all 12 reach the picture |
+| `tools/arena_presets_table.py --check`, and the preset kit's `build . --check` on the compiled-in XML — Resolume's preset menu matches the Preset control | pass |
 | registration, OpenFX plist, ad-hoc sign, `lipo` | pass |
 
 **What has and hasn't been checked in a host:**

@@ -123,6 +123,27 @@ controls; editing any of them afterwards falls back to Custom.
 **They leave Depth alone on purpose.** Whether a clip carries a usable depth map is a fact about
 the footage, not a look.
 
+### Presets in Resolume's own menu
+
+From v0.1.8 Resolume's own preset menu, the dropdown at the top of the effect's panel, has eleven:
+the seven factory shots, which also set the Preset control so the two agree, plus four the
+control doesn't have.
+
+- **Mirror Pull**: a hard pull back with mirrored edges, so the widened frame shows no smear.
+- **Far Anchor**: the far plane locked instead of the subject, so the foreground swells towards
+  you.
+- **Gentle Drift**: a slow, shallow move, for under a long shot.
+- **Punch In Black**: a hard push in with black edges.
+
+There's nothing to install. The first time Arena or Avenue loads Vertigo, it writes them into
+`Documents/Resolume Arena/Presets/Video Effects/SW Vertigo/` before Resolume reads that folder,
+so they're there on the first launch. They leave **Depth**, **Centre X**, **Centre Y**,
+**Overscan**, **Quality** and Arena's own Opacity alone, because the depth and the framing belong
+to your footage and the rest to your machine and your composition. Vertigo only replaces a preset
+it wrote and you haven't changed: edit one and yours stays, delete one and it stays gone. Delete
+the whole folder to get them all back. Set `STOATWORKS_ARENA_PRESETS=off` to stop it writing
+anything.
+
 ---
 
 ## If it looks wrong
