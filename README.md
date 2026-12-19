@@ -32,15 +32,15 @@ about the optical axis; a real depth map doesn't do that.</sub>
 
 ## Download
 
-**[v0.1.8](https://github.com/stoatworks-labs/vertigo/releases/tag/v0.1.8)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.1.9](https://github.com/stoatworks-labs/vertigo/releases/tag/v0.1.9)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`vertigo-0.1.8-macos-universal.dmg`](https://github.com/stoatworks-labs/vertigo/releases/download/v0.1.8/vertigo-0.1.8-macos-universal.dmg) | 238 KB |
-| Universal (Apple Silicon + Intel) · .zip archive | [`vertigo-macos-universal.zip`](https://github.com/stoatworks-labs/vertigo/releases/latest/download/vertigo-macos-universal.zip) | 197 KB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`vertigo-0.1.9-macos-universal.dmg`](https://github.com/stoatworks-labs/vertigo/releases/download/v0.1.9/vertigo-0.1.9-macos-universal.dmg) | 238 KB |
+| Universal (Apple Silicon + Intel) · .zip archive | [`vertigo-macos-universal.zip`](https://github.com/stoatworks-labs/vertigo/releases/latest/download/vertigo-macos-universal.zip) | 196 KB |
 | Universal (Apple Silicon + Intel) · .zip archive (OpenFX — Resolve, Vegas, Nuke) | [`vertigo-ofx-macos-universal.zip`](https://github.com/stoatworks-labs/vertigo/releases/latest/download/vertigo-ofx-macos-universal.zip) | 230 KB |
 
 </details>
@@ -50,7 +50,7 @@ about the optical axis; a real depth map doesn't do that.</sub>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`vertigo-0.1.8-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/vertigo/releases/download/v0.1.8/vertigo-0.1.8-windows-x86_64-setup.exe) | 257 KB |
+| x64 · .exe installer | [`vertigo-0.1.9-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/vertigo/releases/download/v0.1.9/vertigo-0.1.9-windows-x86_64-setup.exe) | 257 KB |
 | x64 · .zip archive | [`vertigo-windows-x86_64.zip`](https://github.com/stoatworks-labs/vertigo/releases/latest/download/vertigo-windows-x86_64.zip) | 132 KB |
 | x64 · .zip archive (OpenFX — Resolve, Vegas, Nuke) | [`vertigo-ofx-windows-x86_64.zip`](https://github.com/stoatworks-labs/vertigo/releases/latest/download/vertigo-ofx-windows-x86_64.zip) | 66 KB |
 
